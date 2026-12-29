@@ -10,4 +10,6 @@ keywords = ["game-theory", "bayesian", "incomplete-information", "signaling", "m
 categories = ["mathematics", "science", "economics"]
 readme = "README.md"
 
+homepage = "https://github.com/SuperInstance/bayesian-game"
+documentation = "https://docs.rs/bayesian-game"
 [dependencies]
